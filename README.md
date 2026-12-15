@@ -109,7 +109,7 @@ I learned that assembly works directly with registers and memory, and that every
 The tricky parts were preparing `RDX` before division and understanding why loading a 32-bit value clears the upper half of the register. In high-level languages the compiler handles these details, while in assembly the programmer controls them.
 
 
-
+Questions:
 
 1. What is the difference between binary, decimal, and hexadecimal?
 They differ in their base. Binary uses 2 digits (0, 1), decimal uses 10 (0–9),and hexadecimal uses 16 (0–9, A–F). One hex digit equals exactly 4 bits, so hex is a convenient way to write memory and register contents.
