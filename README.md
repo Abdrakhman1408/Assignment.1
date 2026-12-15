@@ -140,6 +140,3 @@ MOV copies data between operands of the same size. MOVZX takes a smaller source 
 
 10. What is the role of the instruction pointer and general-purpose registers?
 RIP holds the address of the next instruction. The CPU fetches, decodes, and executes it,while RIP moves to the next one or to another address on a jump or call. General-purpose registers (rax, rbx, rcx, rdx, r8, r9, etc.) hold operands, addresses, and results.
-
-
-
