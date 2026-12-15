@@ -86,13 +86,6 @@ The program:
 | 125 / 8, remainder | `remainder` | 5 | 5 |
 | -37 + 8 | `signed_result` | -29 | -29 |
 
-The copies in `.bss` match the original values.
-
-**Screenshots:**
-
-![Registers after loading](docs/screenshots/registers.png)
-
-![Memory and results](docs/screenshots/memory.png)
 
 ## E. Instructions to Assemble and Run
 
