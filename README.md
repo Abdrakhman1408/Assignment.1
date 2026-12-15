@@ -90,9 +90,9 @@ The copies in `.bss` match the original values.
 
 **Screenshots:**
 
-![Registers after loading](docs/screenshots/registers.png)
+![Registers after loading](pictures/screenshots/registers.png)
 
-![Memory and results](docs/screenshots/memory.png)
+![Memory and results](pictures/screenshots/memory.png)
 
 ## E. Instructions to Assemble and Run
 
